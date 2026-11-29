@@ -14,7 +14,7 @@ you can discover a track, as in caribena music, this is to like a job or like ot
 
 - 👉 Rejoignez notre communauté et laissez-vous emporter par les rythmes entraînants et l’énergie festive de tous les styles de musique.
 
-- articles
+- events title date heure subtitle description content_article image
 - Image , mon artiste favori en live my Fav Stage : release party de mon album, premier acte de mon spectacle date
 - image MyBigEvent 2026 : rendez vous  de ma date  date
 Lire la suite »
