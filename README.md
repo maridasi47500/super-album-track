@@ -14,3 +14,11 @@ you can discover a track, as in caribena music, this is to like a job or like ot
 
 - 👉 Rejoignez notre communauté et laissez-vous emporter par les rythmes entraînants et l’énergie festive de tous les styles de musique.
 
+- articles
+- Image , mon artiste favori en live my Fav Stage : release party de mon album, premier acte de mon spectacle date
+- image MyBigEvent 2026 : rendez vous  de ma date  date
+Lire la suite »
+- Mise en avant - Clips avec photo, nom du style, artiste et titre
+- table clips, table artistes, table articles
+- pour clips à la place de voir (voir ce clip) écrire "découvrir"
+- pour artiste liste par premier lettre (avec sans la photo)
